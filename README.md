@@ -40,4 +40,4 @@ Both React sites' prompts load their images from `assets.uberdesigner.ai`. Some 
 Any static server works, for example `npx serve .` from the repo root.
 
 ---
-Built by [Zynter Soft](https://www.linkedin.com/company/zyntersoft) · zyntersoft@gmail.com
+Built by [Zynter Soft](https://zyntersoft.com/) · [LinkedIn](https://www.linkedin.com/company/zyntersoft) · zyntersoft@gmail.com
